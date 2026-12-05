@@ -18,6 +18,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.4.1",
+          "buildVersion": "7",
+          "date": "2026-12-06T00:46:00+09:00",
+          "localizedDescription": "• 新增国内更新多路选线：检测更新与下载安装包优先借道你们自己的中转站代拉加速并缓存；中转站离线或未配置时自动切入内置多条国内友好加速通道与海外原通道兜底",
+          "downloadURL": "https://github.com/shu2223/CoWatch-Releases/releases/download/v1.4.1/CoWatch-v1.4.1.ipa",
+          "size": 2648453,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.4.0",
           "buildVersion": "6",
           "date": "2026-12-06T00:25:00+09:00",
