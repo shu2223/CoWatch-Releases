@@ -18,6 +18,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.4.4",
+          "buildVersion": "10",
+          "date": "2026-12-06T01:35:00+09:00",
+          "localizedDescription": "• 彻底修复外放模式首次进房麦克风灯不亮与听不到对方声音：每次切换新建独立音频引擎、内置直采免格式报错，并强制外放走大扬声器\n• 手动点击「检查更新」自动穿透缓存，新版本发布后立即可刷出",
+          "downloadURL": "https://github.com/shu2223/CoWatch-Releases/releases/download/v1.4.4/CoWatch-v1.4.4.ipa",
+          "size": 2689353,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.4.3",
           "buildVersion": "9",
           "date": "2026-12-06T01:20:00+09:00",
