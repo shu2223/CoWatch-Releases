@@ -18,6 +18,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.5.0",
+          "buildVersion": "12",
+          "date": "2026-12-06T01:52:00+09:00",
+          "localizedDescription": "• 彻底消除双人看片卡顿：升级单主控平滑同步与 15 秒在线预缓冲，不再双端互相硬拽进度条清空缓冲\n• 新增私人片库「一键缓存到本机」（支持断点续传）与看片界面实时缓存/预缓冲秒数显示\n• 新增一键全屏横屏 / 竖屏切换按钮（开启竖屏锁定也能直接横屏观影）\n• 升级双声道立体声语音输出，解决外放及耳机听不到对方说话的问题",
+          "downloadURL": "https://github.com/shu2223/CoWatch-Releases/releases/download/v1.5.0/CoWatch-v1.5.0.ipa",
+          "size": 2775537,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.4.5",
           "buildVersion": "11",
           "date": "2026-12-06T01:40:00+09:00",
