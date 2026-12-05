@@ -18,6 +18,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.5.2",
+          "buildVersion": "14",
+          "date": "2026-12-06T02:36:00+09:00",
+          "localizedDescription": "• 语音音质跃升至超清通话级：全面换装苹果系统级宽频语音编码与防混叠人声净化，人声清晰饱满自然\n• 彻底根治说话越久延迟越滚到 10 秒的问题：升级独立高优先级直连通道、全场景静音智能停发与毫秒级防积压自动追平，延迟死死锁在百毫秒级\n• 解耦前后台与锁屏观影：一方切后台或锁屏绝不拖停还在看片的一方，彻底消除 6 秒无限倒退循环与缓冲卡住假播；切回软件后自动追赶对齐到更快一方的进度\n• 全面免疫本地续签虚拟网卡（LocalDevVPN）：长开或中途开关均不卡顿不断连，同时修复影厅顶部口令与状态胶囊挤压换行",
+          "downloadURL": "https://github.com/shu2223/CoWatch-Releases/releases/download/v1.5.2/CoWatch-v1.5.2.ipa",
+          "size": 2876080,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.5.1",
           "buildVersion": "13",
           "date": "2026-12-06T02:18:00+09:00",
