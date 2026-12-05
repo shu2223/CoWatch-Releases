@@ -18,6 +18,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.4.3",
+          "buildVersion": "9",
+          "date": "2026-12-06T01:20:00+09:00",
+          "localizedDescription": "• 彻底解决跨国连麦无声与频繁提示「网络波动，正在自动重连」：升级高保真压缩语音通道（流量降至原来的六分之一）\n• 新增防发包拥堵背压控制与断线重连后语音缓冲自愈，弱网或对方重连后立即恢复清晰说话声",
+          "downloadURL": "https://github.com/shu2223/CoWatch-Releases/releases/download/v1.4.3/CoWatch-v1.4.3.ipa",
+          "size": 2685451,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.4.2",
           "buildVersion": "8",
           "date": "2026-12-06T01:01:00+09:00",
