@@ -1,0 +1,41 @@
+{
+  "name": "双人影厅官方源",
+  "subtitle": "CoWatch 自动更新软件源",
+  "description": "专为两个人打造的苹果手机同步观影与低功耗整晚连麦软件。",
+  "identifier": "com.cowatch.source",
+  "website": "https://github.com/shu2223/CoWatch-Releases",
+  "iconURL": "https://raw.githubusercontent.com/shu2223/CoWatch-Releases/main/AppIcon-1024.png",
+  "tintColor": "#0A84FF",
+  "apps": [
+    {
+      "name": "双人影厅",
+      "bundleIdentifier": "com.cowatch.theater",
+      "developerName": "CoWatch",
+      "subtitle": "异国严密同步 · 独立高清连麦",
+      "localizedDescription": "专为两个人打造的同步观影与低功耗整晚连麦软件。支持私人片库、本地互传、百度网盘原生同步播放，以及房内双端同步切换看片与低功耗纯连麦。",
+      "iconURL": "https://raw.githubusercontent.com/shu2223/CoWatch-Releases/main/AppIcon-1024.png",
+      "tintColor": "#0A84FF",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "buildVersion": "6",
+          "date": "2026-12-06T00:25:00+09:00",
+          "localizedDescription": "• 新增检测更新与一键升级：首页温和提醒新版，支持设置页一键接入 SideStore 专属软件源或直接唤起更新安装\n• 统一房间入口与双人同步切模式：首页只开一种私密房间，进房后任意一方切换「看片 ↔ 低功耗纯连麦」，对方手机自动同步切换且语音不断线",
+          "downloadURL": "https://github.com/shu2223/CoWatch-Releases/releases/download/v1.4.0/CoWatch-v1.4.0.ipa",
+          "size": 2641864,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "用于双人影厅内与对方实时高清语音连麦",
+          "NSPhotoLibraryUsageDescription": "用于从手机相册挑选视频同步观看或上传到私人片库",
+          "NSLocalNetworkUsageDescription": "用于连接局域网或自建的双人影厅服务器"
+        }
+      }
+    }
+  ],
+  "news": []
+}
