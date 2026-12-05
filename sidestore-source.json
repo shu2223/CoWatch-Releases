@@ -18,6 +18,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.4.2",
+          "buildVersion": "8",
+          "date": "2026-12-06T01:01:00+09:00",
+          "localizedDescription": "• 修复适配精简特化版「自动续签 / SideStore」：直接在软件内高速下载新版安装包并弹出系统分享栏，点选「自动续签」即可直接覆盖安装\n• 移除设置页不适用的软件源入口，保留中转站代拉与多路国内加速选线",
+          "downloadURL": "https://github.com/shu2223/CoWatch-Releases/releases/download/v1.4.2/CoWatch-v1.4.2.ipa",
+          "size": 2678636,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.4.1",
           "buildVersion": "7",
           "date": "2026-12-06T00:46:00+09:00",
