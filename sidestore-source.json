@@ -18,6 +18,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.4.5",
+          "buildVersion": "11",
+          "date": "2026-12-06T01:40:00+09:00",
+          "localizedDescription": "• 彻底消除跨国连麦声音卡顿：优化抖动缓冲，不再误扔延迟到达的语音包\n• 房间内新增清晰独立的「对方在房内 / 对方正在说话 / 对方已退出」实时状态条\n• 修复一方重连时误报对方离线的问题，心跳与收到语音时自动对齐双方在房状态",
+          "downloadURL": "https://github.com/shu2223/CoWatch-Releases/releases/download/v1.4.5/CoWatch-v1.4.5.ipa",
+          "size": 2695075,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.4.4",
           "buildVersion": "10",
           "date": "2026-12-06T01:35:00+09:00",
