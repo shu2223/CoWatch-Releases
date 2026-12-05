@@ -18,6 +18,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.5.1",
+          "buildVersion": "13",
+          "date": "2026-12-06T02:18:00+09:00",
+          "localizedDescription": "• 彻底修复百度网盘及本地 4K 高清影片「有声音没画面」黑屏问题：播放时自动无损修正苹果拒认的画面编码标记，满血输出原画质与杜比音效\n• 新增网盘全格式自动兼容兜底：遇到苹果原生不支持的特殊视频封装（如 MKV / AVI / FLV 等），自动无缝切入网盘云端 1080P 高清流，同厅双方同步流畅出画",
+          "downloadURL": "https://github.com/shu2223/CoWatch-Releases/releases/download/v1.5.1/CoWatch-v1.5.1.ipa",
+          "size": 2825407,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.5.0",
           "buildVersion": "12",
           "date": "2026-12-06T01:52:00+09:00",
