@@ -18,6 +18,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.5.3",
+          "buildVersion": "15",
+          "date": "2026-12-06T02:50:00+09:00",
+          "localizedDescription": "• 彻底消除连麦「电流滋滋声」与失真卡顿：废除网络抖动时重复播放旧声波造成的电流嗡鸣，升级零阻塞独立声卡环形缓冲与余弦柔化消音过渡，人声干净顺滑无爆音\n• 切回前台自动追上更快进度时，屏幕上方轻闪「已追上当前进度」灵动胶囊提示\n• 精简移除选片页底部的旧版网页套壳网盘冗余入口，释放内存并统一走原生高清直连\n• 包含 1.5.1–1.5.2 全部核心升级：网盘与原片有声无画自动修复、苹果超清宽频语音编码、杜绝说话越久延迟滚到 10 秒、前后台锁屏互不拖累以及本地续签虚拟通道免干扰",
+          "downloadURL": "https://github.com/shu2223/CoWatch-Releases/releases/download/v1.5.3/CoWatch-v1.5.3.ipa",
+          "size": 2845103,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.5.2",
           "buildVersion": "14",
           "date": "2026-12-06T02:36:00+09:00",
