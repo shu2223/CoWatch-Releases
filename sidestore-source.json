@@ -12,11 +12,20 @@
       "bundleIdentifier": "com.cowatch.theater",
       "developerName": "CoWatch",
       "subtitle": "异国严密同步 · 独立高清连麦",
-      "localizedDescription": "专为两个人打造的同步观影与低功耗整晚连麦软件。支持私人片库、本地互传、百度网盘原生同步播放，以及房内双端同步切换看片与低功耗纯连麦。",
+      "localizedDescription": "专为两个人打造的同步观影与低功耗整晚连麦软件。支持私人片库、B 站站内逛着看、本地互传、百度网盘原生高清同步播放，以及房内双端同步切换看片与低功耗纯连麦。",
       "iconURL": "https://raw.githubusercontent.com/shu2223/CoWatch-Releases/main/AppIcon-1024.png",
       "tintColor": "#0A84FF",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "1.6.0",
+          "buildVersion": "16",
+          "date": "2026-12-06T14:42:00+09:00",
+          "localizedDescription": "• 全新「B 站站内逛着看」：选片页新增 B 站入口，登录账号即可直接刷首页推荐、翻个人收藏夹，支持搜索关键词与粘贴分享链接（含多P选集与进度续播）；点开 UP 主视频后双方各自直连同步开播，完整保留连麦高清音质与独立调音台\n• 百度网盘高清画质跃升：升级 1080P / 2K / 4K 原画质无损封装播放，起播更快更稳\n• 卡顿不拖累对方：升级无阻塞追赶同步，一方缓冲时不再拉停顺畅观影的一方，恢复后自动平滑追齐\n• 新增银幕中央实时缓冲速度浮窗：加载卡顿时清晰显示实时网速",
+          "downloadURL": "https://github.com/shu2223/CoWatch-Releases/releases/download/v1.6.0/CoWatch-v1.6.0.ipa",
+          "size": 3406138,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.5.3",
           "buildVersion": "15",
