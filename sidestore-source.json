@@ -18,6 +18,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.7.0",
+          "buildVersion": "17",
+          "date": "2026-12-06T15:31:00+09:00",
+          "localizedDescription": "• 独立 UDP 低延迟语音通道（自动兜底 WebSocket）：彻底消灭跨国丢包时的 TCP 队头阻塞，连麦人声更跟手不吞字\n• 在线片库「边看边缓」统一稀疏磁盘缓存：看过的画面自动落盘复用，往回拖拽 0 流量秒开；点离线缓存直接续接已看区块不重复下载，看完整片自动转离线\n• 3 路并发大文件传输引擎：片库上传、离线缓存、本地互传全部升级为 3 路并发滑动窗口 + 单分片自动重试，跨国吞吐大幅提速\n• 硬件 HEVC 省流高清压缩上传 + 服务端 HLS 自适应多码率（原画 + 720P 流畅）：上传前可选硬件瘦身 60%~75%，弱网自动切换流畅档不转圈\n• 全源流畅度再升级：起播 4 秒抢先出画并动态扩至 30 秒前向缓冲，新增 MP4 1MB 块级预读缓存、B 站缩略图 WebP 缓存加载与 CDN 记忆、百度网盘三档并发探测及更新源并发竞速",
+          "downloadURL": "https://github.com/shu2223/CoWatch-Releases/releases/download/v1.7.0/CoWatch-v1.7.0.ipa",
+          "size": 3565035,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.6.0",
           "buildVersion": "16",
           "date": "2026-12-06T14:42:00+09:00",
